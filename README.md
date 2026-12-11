@@ -9,7 +9,7 @@ Ce dépôt contient **mon TP de la séance 3**. Deux notebooks, à faire **dans 
 | **1** | **Partie 1 · Pratiquer** : 26 exercices en 5 parties, de votre première Series jusqu'au nettoyage | environ 2 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s03/blob/main/tp-seance-03.ipynb) |
 | **2** | **Partie 2 · Mini‑projet Titanic** : charger, auditer, nettoyer en décidant, puis écrire un tableau propre et son journal | environ 45 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s03/blob/main/mini-projet-03/mini-projet-03.ipynb) |
 
-📽️ **Diapos de la séance** : [les feuilleter sur la page du cours](https://yelallioui.github.io/python-for-ds/#diapos-s3) ou [télécharger le PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S3-Pandas-nettoyer.pdf). Les notebooks y renvoient par numéro de diapo.
+📽️ **Page de la séance** : [programme, plan des diapos et aide-mémoire](https://yelallioui.github.io/python-for-ds/seance-3-pandas-nettoyer/) sur le site du cours, ou les diapos en [PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S3-Pandas-nettoyer.pdf). Les notebooks y renvoient par numéro de diapo.
 
 ---
 
